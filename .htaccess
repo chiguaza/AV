@@ -1,0 +1,21 @@
+# Activar el uso de las reglas de reescritura
+RewriteEngine On
+
+# Eliminar las extensiones .html y .php de las URLs
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^([^/]+)/?$ $1.html [L]
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^/]+)/?$ $1.php [L]
+
+# Redirigir directorios sin la barra al final a la versión con barra
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^(.*[^/])$ /$1/ [L,R=301]
+
+# Permitir acceso a las carpetas sin especificar index.html o index.php
+DirectoryIndex index.html index.php
+
+# Manejar errores 404 y redirigir a una página personalizada (opcional)
+ErrorDocument 404 /404.html

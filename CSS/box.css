@@ -1,0 +1,60 @@
+      .box1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--verde-claro);
+        box-shadow: var(--box-sh2);
+        border-radius: 12px;
+        color: black;
+        margin: 25px;
+        padding: 10px;
+      }
+      .box1-img {
+        width: 65%;
+        /* flex: 0 0 60%; */
+        height: 80vh;
+        position: relative;
+        background-image: url(LP/CHIGUAZA/IMAGES/Bienvenidos.webp);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-radius: 10px;
+        animation: movimiento1 10s infinite ease-in-out alternate;
+      }
+      .box2-img {
+        width: 65%;
+        /* flex: 0 0 60%; */
+        height: 80vh;
+        position: relative;
+        background-image: url(LP/CHIGUAZA/IMAGES/Nosotros.webp);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-radius: 50%;
+        animation: movimiento1 10s infinite ease-in-out alternate;
+      }
+      .box3-img {
+        width: 65%;
+        /* flex: 0 0 60%; */
+        height: 80vh;
+        position: relative;
+        background-image: url(LP/CHIGUAZA/IMAGES/Nosotros2.webp);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-radius: 15px;
+        animation: movimiento1 10s infinite ease-in-out alternate;
+      }
+        .box0-img {
+        /* width: %; */
+        /* flex: 0 0 60%; */
+        height: 80vh;
+        margin: 20px 0;
+        position: relative;
+        background-image: url(LP/CHIGUAZA/IMAGES/chiguaza-canoas-atardecer.webp);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-radius: 15px;
+        animation: movimiento0 10s infinite ease-in-out alternate;
+      }

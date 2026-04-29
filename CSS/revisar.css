@@ -1,0 +1,162 @@
+.caja1 {
+  display: flex;
+  width: 95%;
+  /* max-width: 1600px; */
+  margin: 0 auto;
+  overflow: hidden; /* Evita problemas si hay bordes o sombras */
+  background-color: var(--gris-suave); /* Fondo suave definido en variables */
+  box-shadow: var(--box-sh2); /* Usa la sombra sublime ya definida */
+  border-radius: 12px; /* Opcional: para suavizar esquinas */
+  transition: var(--transición);
+  margin: 25px;
+  padding: 10px;
+}
+
+.caja1-img1 {
+  flex: 0 0 65%; /* Ocupa exactamente el 65% del contenedor */
+  height: 80vh; /* Ajusta la altura según necesidad, puedes cambiarlo a 100% si lo prefieres */
+  overflow: hidden;
+  border-radius: 12px 0 0 12px; /* Esquinas redondeadas solo en los lados externos */
+}
+
+.caja1-img img1 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Mantiene la proporción y cubre todo el contenedor */
+  display: block;
+}
+
+.caja-redonda {
+  border-radius: 50%;
+}
+
+.caja1-txt {
+  flex: 0 0 35%; /* Ocupa exactamente el 35% del contenedor */
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  background: var(--gradiente1); /* Usa el gradiente definido en variables */
+  color: white;
+  border-radius: 0 12px 12px 0;
+  text-align: center;
+}
+
+.caja1-txt h1 {
+  font-size: var(--fz1);
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+.caja1-txt h2 {
+  font-size: var(--fz2);
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.caja1-txt p {
+  font-size: var(--fz3);
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* Responsive: Cambia a columna cuando el ancho sea menor a 700px */
+@media (max-width: 850px) {
+  .caja1 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .caja1-img {
+    flex: 0 0 100%;
+    height: 50vh;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .caja1-txt {
+    flex: 0 0 100%;
+    padding: 1.5rem;
+    border-radius: 0 0 12px 12px;
+    background: var(--gradiente1);
+  }
+
+  .caja1-txt h1 {
+    font-size: 1.6rem;
+  }
+
+  .caja1-txt h2 {
+    font-size: 1.1rem;
+  }
+
+  .caja1-txt p {
+    font-size: 0.95rem;
+  }
+}
+
+.caja1 {
+  display: flex;
+}
+.caja1-animacion {
+  width: 100%;
+  height: 80vh;
+  position: relative;
+  background-image: url(LP/SANANDRES/IMAGES/naturaleza.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  animation: movimiento 10s infinite ease-in-out alternate;
+}
+.caja1-animacion2 {
+  width: 100%;
+  height: 80vh;
+  position: relative;
+  background-image: url(IMG/1.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  animation: movimiento 10s infinite ease-in-out alternate;
+}
+@keyframes movimiento {
+  from {
+    background-position: bottom left;
+  }
+  to {
+    background-position: top right;
+  }
+}
+
+/* Desde aqui revisar */
+
+.caja1 {
+  display: flex;
+}
+.caja1-animacion {
+  width: 100%;
+  height: 80vh;
+  position: relative;
+  background-image: url(LP/SANANDRES/IMAGES/naturaleza.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  animation: movimiento 10s infinite ease-in-out alternate;
+}
+.caja1-animacion2 {
+  width: 100%;
+  height: 80vh;
+  position: relative;
+  background-image: url(IMG/1.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  animation: movimiento 10s infinite ease-in-out alternate;
+}
+@keyframes movimiento {
+  from {
+    background-position: bottom left;
+  }
+  to {
+    background-position: top right;
+  }
+}

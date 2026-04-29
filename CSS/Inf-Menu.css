@@ -1,0 +1,308 @@
+/* borrar */
+.caja2 {
+  width: 550px;
+  height: 450px;
+  box-shadow: var(--box-sh1);
+  margin: 25px auto;
+  border-radius: var(--border1r);
+}
+.pegajoso {
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+}
+.socialmedia {
+  width: 100%;
+  height: 60px;
+  background-color: var(--backg-rs);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.inf-sm {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon-rs {
+  width: calc(15px + 1.51vw);
+  height: calc(15px + 1.51vw);
+  border: 2px solid white;
+  border-radius: 50%;
+  margin: 10px;
+}
+.txt-icon {
+  font-size: calc(3px + 1.81vw);
+}
+
+/* Desde aqui los CSS para el menu */
+
+@media (max-width: 600px) {
+  .icon-rs {
+    margin: 4px;
+    /* display: none; */
+  }
+  .socialmedia {
+    height: 45px;
+  }
+}
+
+/* DESDE AQUI COMENZAMOS PARA EL MENU */
+
+/*HEADER SUPERIOR*/
+/* yo mismo */
+.btn-menu {
+  width: 50px;
+  color: red;
+  background-color: red;
+  border-radius: 10px;
+  margin-top: 9px;
+  margin-left: 10px;
+}
+
+/* yo mismo */
+
+/* .header__superior {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+} */
+
+.search input {
+  width: 300px;
+  padding: 10px;
+}
+
+/*BARRA MENU*/
+
+.container__menu {
+  width: 100%;
+  height: 70px;
+  background: var(--backg-menu);
+  padding: 0px 20px;
+  position: relative;
+}
+
+.menu {
+  max-width: 1200px;
+  margin: auto;
+  height: 100%;
+}
+
+nav {
+  height: 100%;
+}
+
+nav > ul {
+  height: 100%;
+  display: flex;
+}
+
+nav ul li {
+  height: 100%;
+  list-style: none;
+  position: relative;
+}
+
+nav > ul > li:first-child > a {
+  background-image: url(../img/home.png);
+  background-size: 24px;
+  background-repeat: no-repeat;
+  background-position: center center;
+  padding: 20px 40px;
+}
+
+nav > ul > li:first-child:hover > a {
+  background-image: url(../img/home.png);
+  background-size: 24px;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+nav > ul > li > a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 14px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 14px;
+  transition: all 300ms ease;
+}
+
+nav > ul > li > a:hover {
+  transform: scale(1.1);
+  background: #0074c7;
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
+}
+
+#selected {
+  transform: scale(1.1);
+  background-color: #0074c7;
+  box-shadow: 0px 0px 10px 0px rgba(236, 19, 19, 0.5);
+}
+
+/*SUBMENU*/
+
+nav ul li ul {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  position: absolute;
+  top: 90px;
+  left: -5px;
+  padding: 14px 0px;
+  visibility: hidden;
+  opacity: 0;
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
+  z-index: 10;
+  transition: all 300ms ease;
+}
+
+nav ul li:hover ul {
+  visibility: visible;
+  opacity: 1;
+  top: 70px;
+}
+
+nav ul li ul:before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-bottom: 12px solid white;
+  position: absolute;
+  top: -12px;
+  left: 20px;
+}
+
+nav ul li ul li a {
+  display: block;
+  color: #0099e9;
+  padding: 6px;
+  padding-left: 14px;
+  margin-top: 10px;
+  font-size: 14px;
+  text-transform: uppercase;
+  transition: all 300ms ease;
+}
+
+nav ul li ul li a:hover {
+  background: #0074c7;
+  color: #fff;
+  transform: scale(1.2);
+  padding-left: 30px;
+  font-size: 14px;
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
+}
+
+/*ELEMENTOS RESPONSIVOS*/
+
+.icon__menu {
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+  width: 26px;
+  height: 100%;
+  display: none;
+  align-items: center;
+}
+
+#label__check {
+  width: 26px;
+  height: 100%;
+  display: none;
+  position: absolute;
+  left: 0px;
+}
+
+#check__menu {
+  display: none;
+}
+
+@media screen and (max-width: 720px) {
+  /* .search input {
+    display: none;
+  } */
+  .icon_menu {
+    /* display: none; */
+  }
+
+  /* .header__superior {
+    padding: 10px;
+  } */
+
+  .logo img {
+    width: 200px;
+  }
+
+  nav > ul {
+    flex-direction: column;
+    background-color: #023877;
+    position: absolute;
+    left: 0px;
+    top: 71px;
+    width: 100%;
+    height: 200px;
+    transition: all 300ms ease;
+    z-index: 100;
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  nav > ul > li > a:hover {
+    transform: scale(1.1);
+  }
+
+  nav ul li ul {
+    left: 60px;
+  }
+
+  nav > ul > li:hover ul {
+    top: 60px;
+  }
+
+  nav > ul > li:first-child a {
+    background-position: 20px;
+  }
+
+  #selected {
+    transform: scale(1);
+  }
+
+  #label__check {
+    display: block;
+  }
+
+  .icon__menu {
+    display: flex;
+  }
+
+  #check__menu:checked ~ nav > ul {
+    height: 350px;
+    visibility: visible;
+    opacity: 1;
+  }
+
+  main {
+    margin-top: 158px;
+  }
+}
+
+/* Para la informacion */
+@media (max-width: 700px) {
+  .rs-li {
+    padding: 2px 3px;
+  }
+}
+@media (max-width: 600px) {
+  .rs-li {
+    padding: 2px 0px;
+  }
+}

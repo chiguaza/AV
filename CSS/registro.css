@@ -1,0 +1,123 @@
+.rojo{
+                color: red;
+                font-size: 1.4em;
+                margin-top: 50px;
+                text-align: center;
+            }
+
+            .Correo {
+                width: 100%;
+                min-width: 350px;
+                max-width: 500px;
+                height: 780px;
+                background: #69cc4e;
+                /* fallback for old browsers */
+                background: -webkit-linear-gradient(to right, #061700, #52c234);
+                /* Chrome 10-25, Safari 5.1-6 */
+                background: linear-gradient(to right, #061700, #52c234);
+                /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+                margin: 10px;
+                display: flex;
+                flex-wrap: wrap;
+                align-content: center;
+                justify-content: center;
+                border-radius: 2%;
+                margin: 45px auto;
+            }
+
+            form,
+            .DatInf {
+                background: #fff;
+                width: 90%;
+                padding: 10px 0;
+                border-radius: 10px;
+                box-shadow: 0 0 rgba(255, 255, 255, 0.8);
+                text-align: justify;
+                display: flex;
+                flex-wrap: wrap;
+                align-content: center;
+                justify-content: center;
+                padding: 15px;
+            }
+
+            .form {
+                width: 100%;
+                margin: auto;
+            }
+
+            form .grupo {
+                position: relative;
+                margin: 40px 15px;
+            }
+
+            input,
+            textarea {
+                background: none;
+                color: #c6c6c6;
+                font-size: 18px;
+                padding: 10px 10px 10px 5px;
+                display: block;
+                width: 100%;
+                border: none;
+                border-bottom: 1px solid green;
+                resize: none;
+            }
+
+            input:focus,
+            textarea:focus {
+                outline: none;
+                color: rgb(94, 93, 93);
+            }
+
+            input:focus ~ label,
+            input:valid ~ .GABY,
+            textarea:focus ~ label,
+            textarea:valid ~ label {
+                position: absolute;
+                top: -25px;
+                font-size: 12px;
+                color: #23931a;
+                font-weight: bold;
+            }
+
+            .Correo label {
+                color: var(--colorTextos);
+                font-size: 16px;
+                position: absolute;
+                left: 5px;
+                top: 10px;
+                transition: 1.0s ease all;
+                pointer-events: none;
+            }
+
+            button {
+                background: background: #52c234;
+                /* fallback for old browsers */
+                background: -webkit-linear-gradient(to right, #061700, #52c234);
+                /* Chrome 10-25, Safari 5.1-6 */
+                background: linear-gradient(to right, #061700, #52c234);
+                /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+                display: block;
+                width: 100px;
+                height: 40px;
+                border: none;
+                color: #fff;
+                border-radius: 4px;
+                font-size: 16px;
+                margin: 10px auto;
+                cursor: pointer;
+            }
+      .form-titulo{
+        font-size: 25px;
+          color: #23931a;
+          text-align: center;
+      }
+            @media screen and (max-width: 768px) {
+                .Contactos h1 {
+                font-size: 22px;
+            }
+            .rojo{
+                font-size: 1.0em;
+
+            }
+            }

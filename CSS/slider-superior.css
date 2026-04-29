@@ -1,0 +1,52 @@
+.slider-superior {
+  /* height: auto; */
+  overflow: hidden;
+}
+.slider-superior ul {
+  display: flex;
+  /* padding: 0; */
+  max-width: 6400px;
+  width: 400%;
+  animation: slide 25s infinite alternate ease-in-out;
+}
+
+.slider-superior li {
+  width: 100%;
+}
+
+.slider-superior img {
+  width: 100%;
+}
+
+@keyframes slide {
+  0% {
+    margin-left: 0;
+  }
+  20% {
+    margin-left: 0;
+  }
+
+  25% {
+    margin-left: -100%;
+  }
+  45% {
+    margin-left: -100%;
+  }
+
+  50% {
+    margin-left: -200%;
+  }
+  70% {
+    margin-left: -200%;
+  }
+
+  75% {
+    margin-left: -300%;
+  }
+  100% {
+    margin-left: -300%;
+  }
+}
+
+.caja1-img {
+}

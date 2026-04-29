@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hostería San Andrés</title>
+    <link rel="stylesheet" href="CSS/slider-superior.css" />
+    <link rel="stylesheet" href="CSS/globales.css" />
+    <link rel="stylesheet" href="CSS/servicios.css" />
+    <link rel="stylesheet" href="CSS/registro.css" />
+    <link rel="stylesheet" href="CSS/sanandres.css" />
+    <link rel="stylesheet" href="CSS/mas-css.css" />
+
+    <style>
+      .box1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--verde-claro);
+        box-shadow: var(--box-sh2);
+        border-radius: 12px;
+        color: black;
+        margin: 25px;
+        padding: 10px;
+      }
+      .box1-img {
+        width: 65%;
+        /* flex: 0 0 60%; */
+        height: 80vh;
+        position: relative;
+        background-image: url(LP/SANANDRES/IMAGES/naturaleza.webp);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-radius: 10px;
+        animation: movimiento1 10s infinite ease-in-out alternate;
+      }
+      .box2-img {
+        width: 65%;
+        /* flex: 0 0 60%; */
+        height: 80vh;
+        position: relative;
+        background-image: url(LP/SANANDRES/IMAGES/rl.webp);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-radius: 50%;
+        animation: movimiento1 10s infinite ease-in-out alternate;
+      }
+      .box3-img {
+        width: 65%;
+        /* flex: 0 0 60%; */
+        height: 80vh;
+        position: relative;
+        background-image: url(LP/SANANDRES/IMAGES/img4.webp);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-radius: 15px;
+        animation: movimiento1 10s infinite ease-in-out alternate;
+      }
+        .box0-img {
+        /* width: %; */
+        /* flex: 0 0 60%; */
+        height: 80vh;
+        margin: 20px 0;
+        position: relative;
+        background-image: url(LP/SANANDRES/IMAGES/img5.webp);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        border-radius: 15px;
+        animation: movimiento0 10s infinite ease-in-out alternate;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slider-superior">
+      <ul>
+        <li><img src="LP/SANANDRES/IMAGES/S1.webp" alt="" /></li>
+        <li><img src="LP/SANANDRES/IMAGES/S2.webp" alt="" /></li>
+        <li><img src="LP/SANANDRES/IMAGES/S3.webp" alt="" /></li>
+        <li><img src="LP/SANANDRES/IMAGES/S4.webp" alt="" /></li>
+      </ul>
+    </div>
+    
+    <h1 class="stroke4">Bienvenidos a la Hosteria San Andres</h1>
+    <!-- Cajas de presentacion -->
+
+    <div class="box1">
+      <div class="box1-img"></div>
+      <div class="box1-txt">
+        <h1 class="stroke">Bienvenidos a la Hosteria San Andres</h1>
+        <h2>SDonde la naturaleza te abraza</h2>
+        <p>
+          Ubicado en Río Blanco, Morona Santiago, Ecuador. Un refugio de agua
+          cristalina, flora exuberante y fauna única. Ideal para desconectarte
+          del mundo y reconectarte contigo mismo.
+        </p>
+      </div>
+    </div>
+
+    <!-- CARDS PARA EJECUTIVOS -->
+    <div class="container__cards">
+      <div class="card">
+        <div class="cover">
+          <img src="PICTURES/FRECUENTES/fauna5.webp" alt="" />
+          <div class="img__back"></div>
+        </div>
+        <div class="description">
+          <h2>!Disfruta lo increible!</h2>
+          <p>
+            Aves que anuncian el alba, monos aulladores que cantan al atardecer, cigarras anuncian el verano, fauna acuática que surcan ríos escondidos… Cada criatura es una nota en la sinfonía más antigua de la Tierra. ¿Estás listo para escucharla?
+          </p>
+          <input type="button" value="Leer Más" />
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cover">
+          <img src="PICTURES/FRECUENTES/flora1.webp" alt="" />
+          <div class="img__back"></div>
+        </div>
+        <div class="description">
+          <h2>!Vive la Experiencia!</h2>
+          <p>
+            Más que un destino, es una experiencia transformadora. Aquí no solo ves paisajes… los sientes, los escuchas, los vives. Conoce la selva con quienes la protegen, respeta su ritmo y llévate una historia que contarás para siempre.
+          </p>
+          <input type="button" value="Leer Más" />
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cover">
+          <img src="PICTURES/FRECUENTES/FaunaArana.webp" alt="" />
+          <div class="img__back"></div>
+        </div>
+        <div class="description">
+          <h2>!Respira aire puro!</h2>
+          <p>
+            Orquídeas colgando de árboles centenarios, heliconias que brillan al sol, bromelias que guardan el rocío de la mañana… La Amazonía es un jardín vivo que nunca duerme. Descúbrelo con los ojos abiertos y el corazón en calma.
+          </p>
+          <input type="button" value="Leer Más" />
+        </div>
+      </div>
+    </div>
+        <!-- CARDS TIPO FLIP -->
+    <div class="container__card">
+      <div class="card--father">
+        <div class="flip">
+          <div class="card__front" style="background-image: url(LP/CHIGUAZA/IMAGES/Cards-Flip1.webp)">
+            <div class="bg"></div>
+            <div class="body__card_front">
+              <h1>Laberintos y cuevas</h1>
+            </div>
+          </div>
+          <div class="card__back">
+            <div class="body__card_back">
+              <h1>Ruta 1</h1>
+              <p>Laberintos y cuevas. - La existencia de 4 hectáreas de fondo marino, que formas caminos de diferente dirección, ancho, altura, textura, con rocas que van desde uno a cinco metros y llenos de fósiles marinos, que le llamamos LABERINTOS.</p>
+              <input type="button" value="Leer Más" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card--father">
+        <div class="flip">
+          <div
+            class="card__front"
+            style="background-image: url(LP/CHIGUAZA/IMAGES/Cards-Flip2.webp)"
+          >
+            <div class="bg"></div>
+            <div class="body__card_front">
+              <h1>Mina de gas Natural</h1>
+            </div>
+          </div>
+          <div class="card__back">
+            <div class="body__card_back">
+              <h1>Ruta2</h1>
+              <p>
+                La mina de gas natural. - Es un lugar que sale gas metano del subsuelo y por suerte debajo del rio Najembaime, que es pequeño, burbujea en el agua, y con elementos rudimentarios podemos cocinar sobre el agua, sentir el fuego sobre el agua.
+              </p>
+              <input type="button" value="Leer Más" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card--father">
+        <div class="flip">
+          <div
+            class="card__front"
+            style="background-image: url(LP/CHIGUAZA/IMAGES/Cards-Flip3.webp)"
+          >
+            <div class="bg"></div>
+            <div class="body__card_front">
+              <h1>La Huecada
+              </h1>
+            </div>
+          </div>
+          <div class="card__back">
+            <div class="body__card_back">
+              <h1>Ruta3</h1>
+              <p>
+                La Huecada. - Son cañones muy grandes en roca, piedra caliza, que tiene la particularidad de que en la base es ancho y en la parte alta es angosta, permite la creación de las famosas ESTALACTITAS, y hay una de 10 metros aproximadamente.
+              </p>
+              <input type="button" value="Leer Más" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cajas de presentacion del negocio -->
+    <div class="box1">
+      <div class="box1-txt">
+        <h1 class="stroke">Rodrigo López Bermeo, propietario</h1>
+        <h2>Te invito a vivir una experiencia inolvidable !!!</h2>
+        <p>
+          En San Andrés hemos creado un espacio donde cada detalle está pensado
+          para tu bienestar. Ven y déjate envolver por la tranquilidad de la
+          Amazonía..
+        </p>
+      </div>
+      <div class="box2-img"></div>
+    </div>
+
+    <div class="box1">
+      <div class="box1-txt">
+        <h1 class="stroke">Rodrigo López Bermeo, propietario</h1>
+        <h2>Te invito a vivir una experiencia inolvidable !!!</h2>
+        <p>
+          En San Andrés hemos creado un espacio donde cada detalle está pensado
+          para tu bienestar. Ven y déjate envolver por la tranquilidad de la
+          Amazonía..
+        </p>
+      </div>
+      <div class="box3-img"></div>
+    </div>
+
+      <div class="box0-img">
+        <!-- <img src="IMG/1.webp" alt="" /> -->
+      </div>
+    </div>
+
+
+        <div class="videoYoutube">
+      <!-- Video responsive de YouTube -->
+      <div class="video-responsive">
+        <iframe
+          src="https://www.youtube.com/embed/rreMCKnYtEk?si=7yr8bXyol_VLorvG"
+          title="Documental sobre la Amazonía por NatureVista - Español"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        >
+        </iframe>
+      </div>
+      <p class="video-txt">
+        Esto y mucho mas puedes vivir en la 
+        <strong>HOSTERIA SAN ANDRES</strong> hacemos extensivo la invitacion a visitarnos !!!!
+      </p>
+    </div>
+
+    <!-- SERVICIOS -->
+
+    <div class="container">
+      <header>
+        <h1>La Hostería San Andrés ofrece los siguientes servicios</h1>
+      </header>
+
+      <div class="intro">
+        <p>
+          Para ajustarnos a todos los gustos, preferencias y presupuesto de un
+          público variado, exigente y exquisito, ofrecemos:
+        </p>
+      </div>
+
+      <!-- Grupo de Servicios: Hospedaje -->
+      <div class="service-group">
+        <div class="service-header" onclick="toggleService('hospedaje')">
+          <div>
+            <div class="service-title">Hospedaje</div>
+            <div class="service-subtitle">
+              En un ambiente natural, cálido y amigable con el medio ambiente
+            </div>
+          </div>
+          <div class="arrow" id="arrow-hospedaje">▼</div>
+        </div>
+        <div class="service-content" id="hospedaje">
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/hospedaje1.webp"
+                alt="Habitación individual"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Habitación individual completamente amoblada, con servicios de
+                WiFi, agua caliente, baño privado, TV. Incluye desayuno.
+              </div>
+              <div class="service-price">Precio: $20 por persona</div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/hospedaje2.webp"
+                alt="Habitación compartida"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Habitación compartida completamente amoblada, con servicios de
+                WiFi, agua caliente, baño privado, TV. Incluye desayuno.
+              </div>
+              <div class="service-price">Precio: $17 por persona</div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/hospedaje2.webp"
+                alt="Habitación para grupos"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Para grupos, descuentos especiales. Habitación completamente
+                amoblada, con servicios de WiFi, agua caliente, baño privado,
+                TV. Incluye desayuno.
+              </div>
+              <div class="service-price">Precios especiales para grupos</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grupo de Servicios: Piscinas -->
+      <div class="service-group">
+        <div class="service-header" onclick="toggleService('piscinas')">
+          <div>
+            <div class="service-title">Piscinas, Tobogán y Sauna</div>
+            <div class="service-subtitle">
+              Con agua natural, pura que sale de las entrañas de la selva, sin
+              químicos
+            </div>
+          </div>
+          <div class="arrow" id="arrow-piscinas">▼</div>
+        </div>
+        <div class="service-content" id="piscinas">
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/piscinas.webp"
+                alt="Piscinas y tobogán"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Disponemos de piscinas con agua cristalina, que hace juego con
+                el ambiente natural, para adultos y niños. El hidromasaje que
+                nos permite relajar nuestro cuerpo y permite un descanso
+                saludable.
+              </div>
+              <div class="service-price">Precio: $3 por persona</div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/tobogan.webp"
+                alt="Tobogán"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Tobogán con agua natural y cristalina. Diversión para toda la
+                familia.
+              </div>
+              <div class="service-price">Precio: $3 por persona</div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/foto1.webp"
+                alt="Piscina niños"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Área especial para niños de hasta 10 años. Se alquilan equipos
+                para que aprender a nadar los niños.
+              </div>
+              <div class="service-price">Precio: $2 por niño</div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/foto2.webp"
+                alt="Descuentos grupos"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Disfrute en grupo de nuestras instalaciones acuáticas con
+                descuentos especiales.
+              </div>
+              <div class="service-price">Descuentos especiales para grupos</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grupo de Servicios: Alimentación -->
+      <div class="service-group">
+        <div class="service-header" onclick="toggleService('alimentacion')">
+          <div>
+            <div class="service-title">Alimentación</div>
+            <div class="service-subtitle">
+              Disponemos de varios platos, dando especial preferencia al uso de
+              los productos de nuestra zona
+            </div>
+          </div>
+          <div class="arrow" id="arrow-alimentacion">▼</div>
+        </div>
+        <div class="service-content" id="alimentacion">
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/plato1.webp"
+                alt="Ayampaco"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Ayampaco con ensalada, yuca, plátano y agua aromática.
+              </div>
+              <div class="service-price">Precio: $4</div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/plato2.webp"
+                alt="Caldo de gallina criolla"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Caldo de gallina criolla, con yuca y guayusa.
+              </div>
+              <div class="service-price">Precio: $5</div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/plato3.webp"
+                alt="Tres carnes"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Tres carnes a la brasa con ensalada, yuca, plátano y agua
+                aromática.
+              </div>
+              <div class="service-price">Precio: $5</div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/plato4.webp"
+                alt="Picaditas de carne"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Picaditas de carne, con ensalada, yuca y arroz.
+              </div>
+              <div class="service-price">Precio: $5</div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/plato5.webp"
+                alt="Seco de pollo"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Seco de pollo con arroz, ensalada y plátano maduro.
+              </div>
+              <div class="service-price">Precio: $3</div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/plato3.webp"
+                alt="Platos variados"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Variedad de platos disponibles. Puedes hacer el pedido con
+                anticipación.
+              </div>
+              <div class="service-price">Varios precios al escoger</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grupo de Servicios: Varios -->
+      <div class="service-group">
+        <div class="service-header" onclick="toggleService('varios')">
+          <div>
+            <div class="service-title">Servicios Varios</div>
+            <div class="service-subtitle">
+              Disponemos de servicios al aire libre para disfrutar de un encanto
+              puro, limpio y natural
+            </div>
+          </div>
+          <div class="arrow" id="arrow-varios">▼</div>
+        </div>
+        <div class="service-content" id="varios">
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/caballo1.webp"
+                alt="Paseo a caballo"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Paseo a caballo que nos permite sacar el estrés y mejorar la
+                circulación sanguínea, apto para todo público, disponemos de
+                caballos completamente entrenados.
+              </div>
+              <div class="service-price">Precio: $10 por persona</div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/naturaleza.webp"
+                alt="Paseo por áreas naturales"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Caminar en un ambiente fresco, libre de contaminación, es un
+                área natural es relajante.
+              </div>
+              <div class="service-price">
+                NO TIENE COSTO PARA NUESTROS HUÉSPEDES
+              </div>
+            </div>
+          </div>
+          <div class="service-detail">
+            <div class="image-container" onclick="openModal(this)">
+              <img
+                src="LP/SANANDRES/IMAGES/caballo2.webp"
+                alt="Servicios varios"
+                class="service-image"
+              />
+            </div>
+            <div class="service-info">
+              <div class="service-description">
+                Otros servicios recreativos para complementar su experiencia en
+                la hostería.
+              </div>
+              <div class="service-price">Precio: $5</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal para imagen ampliada -->
+      <div id="imageModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage" />
+      </div>
+
+      <section class="gracias">
+        <h1>Gracias por visitarnos</h1>
+        <p>
+          Reiteramos la invitación a vivir una experiencia única en San Andrés,
+          en el corazón de la Amazonía ecuatoriana.
+        </p>
+      </section>
+
+      <div class="reserva">
+        <div class="Correo">
+          <form
+            action="PHP/registrar.php"
+            method="POST"
+            onsubmit="return validar();"
+          >
+            <div class="form">
+              <h1 class="form-titulo">
+                ¡Haz tu reserva hoy y obtén un 10% de descuento!
+              </h1>
+              <div class="grupo">
+                <input type="text" name="nombre" id="nombre" required /><span
+                  class="barra"
+                ></span>
+                <label class="GABY"
+                  >Nombre(s) y apellido(s) <b class="rojo">*</b></label
+                >
+              </div>
+              <div class="grupo">
+                <input type="email" name="correo" id="correo" required /><span
+                  class="barra"
+                ></span>
+                <label class="GABY"
+                  >Correo electrónico <b class="rojo">*</b></label
+                >
+              </div>
+              <div class="grupo">
+                <input
+                  type="text"
+                  name="telefono"
+                  id="telefono"
+                  required
+                /><span class="barra"></span>
+                <label class="GABY"
+                  >Celular (Más código de país) <b class="rojo">*</b></label
+                >
+              </div>
+
+              <div class="grupo">
+                <textarea name="mensaje" id="mensaje" rows="2"></textarea
+                ><span class="barra"></span>
+                <label class="GABY"
+                  >Mensaje: Por favor: Detallar los servicios que los necesita
+                  <br />
+                </label>
+              </div>
+              <p><b class="rojo">* ==> Los datos son olibgatorios</b></p>
+              <button type="submit">Enviar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <footer class="am-footer">
+      <div class="sm-footer">
+        <div class="sm-footer">
+          <h1>Síguenos en redes sociales</h1>
+          <div class="inf-sm">
+            <a target="_blank" href="https://www.facebook.com/AmazoniaViajesEc/"
+              ><img src="ASSETS/facebook.svg" alt="" class="icon-rs"
+            /></a>
+            <a target="_blank" href="https://www.instagram.com/amazonia.viajes/"
+              ><img src="ASSETS/instagram.svg" alt="" class="icon-rs"
+            /></a>
+            <a target="_blank" href=""
+              ><img src="ASSETS/tiktok.svg" alt="" class="icon-rs"
+            /></a>
+            <a target="_blank" href="https://www.youtube.com/@AmazoniaViajes1"
+              ><img src="ASSETS/youtube.svg" alt="" class="icon-rs"
+            /></a>
+            <a href=""
+              ><img src="ASSETS/twitter.svg" alt="" class="icon-rs"
+            /></a>
+          </div>
+        </div>
+      </div>
+      <div class="inf-footer">
+        <h1>Amazonía Viajes y Turismo</h1>
+        <h2>Nuesto fin es poder servirles</h2>
+        <p>
+          Wakan - Espíritu Amazónico Parroquia Proaño, Cantón Morona, Provincia
+          de Morona Santiago, Ecuador Teléfono: 0995006282 | Email:
+          romulogalarza@gmail.com
+        </p>
+        <p>© 2023 Todos los derechos reservados</p>
+      </div>
+    </footer>
+
+    <script src="JS/servicios.js"></script>
+  </body>
+</html>

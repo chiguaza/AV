@@ -1,0 +1,14 @@
+.am-footer {
+  background: var(--gradiente1);
+  text-align: center;
+}
+.sm-footer {
+  max-width: 380px;
+  margin: 10px auto;
+}
+.sm-footer h1 {
+  padding: 10px 0;
+}
+.inf-footer p {
+  padding: 10px 0;
+}
